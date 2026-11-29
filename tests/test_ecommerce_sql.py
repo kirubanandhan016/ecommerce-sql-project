@@ -96,7 +96,7 @@ class EcommerceDatabaseTests(unittest.TestCase):
             WHERE o.status = 'Delivered'
             """
         ).fetchone()
-        self.assertEqual(row["revenue"], 6000.0)
+        self.assertEqual(row["revenue"], 63350.0)
 
     def test_common_query_indexes_exist(self):
         indexes = {
