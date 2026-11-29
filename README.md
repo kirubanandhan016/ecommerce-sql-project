@@ -46,9 +46,9 @@ erDiagram
         text order_status
     }
     ORDER_ITEMS {
-        integer order_item_id PK
-        integer order_id FK
-        integer product_id FK
+        integer order_id PK, FK
+        integer order_id PK, FK
+        integer product_id PK, FK
         integer quantity
         real unit_price
     }
