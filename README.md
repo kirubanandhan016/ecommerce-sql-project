@@ -96,7 +96,7 @@ The SQL files contain the queries; execute them against the initialized database
 Run the schema and sample-data regression suite with Python 3.12:
 
 ```bash
-python -m unittest discover -s tests -v
+python -m pytest -v
 ```
 
 The tests validate seed-data counts, the `order_items` composite primary key, foreign-key enforcement, CHECK constraints, delivered-order revenue, and common query indexes. GitHub Actions runs the same suite on pushes and pull requests.
