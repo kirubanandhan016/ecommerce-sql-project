@@ -47,7 +47,7 @@ erDiagram
     }
     ORDER_ITEMS {
         integer order_id PK, FK
-        integer order_id PK, FK
+        integer product_id PK, FK
         integer product_id PK, FK
         integer quantity
         real unit_price
