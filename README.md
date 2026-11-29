@@ -1,5 +1,7 @@
 # E-Commerce SQL Analytics
 
+[![SQLite database checks](https://github.com/kirubanandhan016/ecommerce-sql-project/actions/workflows/tests.yml/badge.svg)](https://github.com/kirubanandhan016/ecommerce-sql-project/actions/workflows/tests.yml)
+
 **Relational database design and sales analytics using SQL and SQLite.**
 
 This project models a small e-commerce dataset and demonstrates how relational queries can answer questions about customers, products, inventory, and sales.
@@ -88,6 +90,16 @@ Use `.tables` to inspect tables and `.schema` to inspect their definitions.
 - Which categories have the highest average product prices?
 
 The SQL files contain the queries; execute them against the initialized database to inspect the results.
+
+## Automated database checks
+
+Run the schema and sample-data regression suite with Python 3.12:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests validate seed-data counts, the `order_items` composite primary key, foreign-key enforcement, CHECK constraints, delivered-order revenue, and common query indexes. GitHub Actions runs the same suite on pushes and pull requests.
 
 ## Why this project is relevant to backend development
 
